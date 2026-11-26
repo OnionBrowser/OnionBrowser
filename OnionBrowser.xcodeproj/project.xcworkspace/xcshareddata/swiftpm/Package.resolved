@@ -41,8 +41,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/tladesignz/IPtProxy.git",
       "state" : {
-        "revision" : "711a0ed9f5be0794814d04dc82aa9314db5b16db",
-        "version" : "5.8.1"
+        "revision" : "b7f48914e10de6a198510e843e1a7d8f56f658e5",
+        "version" : "5.9.0"
       }
     },
     {
@@ -50,8 +50,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/tladesignz/IPtProxyUI-ios",
       "state" : {
-        "revision" : "e04f21812f0427ac27107b22fc52ac2f7dc9f5b1",
-        "version" : "6.1.0"
+        "revision" : "02359f9b678e3b17d3a4b20b224b4d49ada4d962",
+        "version" : "6.1.1"
       }
     },
     {

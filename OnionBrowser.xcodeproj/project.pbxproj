@@ -1956,7 +1956,7 @@
 			repositoryURL = "https://github.com/tladesignz/IPtProxyUI-ios";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 6.1.0;
+				minimumVersion = 6.1.1;
 			};
 		};
 		A09CCF81308629550014FB5F /* XCRemoteSwiftPackageReference "ImageRow" */ = {
