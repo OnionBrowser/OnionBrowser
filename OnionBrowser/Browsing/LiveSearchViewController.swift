@@ -82,7 +82,14 @@ class LiveSearchViewController: UITableViewController {
 	override func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
 		browserTab?.tabDelegate?.unfocusSearchField()
 
-		browserTab?.search(for: results[indexPath.row])
+		let result = results[indexPath.row]
+
+		if let url = BrowsingViewController.parseSearch(result, ignoreDots: false) {
+			browserTab?.load(url)
+		}
+		else {
+			browserTab?.search(for: result)
+		}
 
 		hide()
 	}
