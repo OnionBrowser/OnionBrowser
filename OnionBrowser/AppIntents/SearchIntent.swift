@@ -26,7 +26,7 @@ struct SearchWebIntent: ShowInAppSearchResultsIntent {
 			throw AppIntentErrors.uiUnavailable
 		}
 
-		if let url = browsingUi.parseSearch(criteria.term) {
+		if let url = BrowsingViewController.parseSearch(criteria.term, ignoreDots: false) {
 			guard browsingUi.addNewTab(url) != nil else {
 				throw AppIntentErrors.failedToCreateTab
 			}

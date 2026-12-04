@@ -35,7 +35,7 @@ extension BrowsingViewController: UITextFieldDelegate {
 				// User is shifting to a new place. Probably a good time to clear old data.
 				WebsiteStorage.shared.cleanup()
 
-				if let url = parseSearch(search) {
+				if let url = Self.parseSearch(search, ignoreDots: false) {
 					debug("#textFieldShouldReturn url=\(url)")
 
 					if let currentTab {
@@ -75,7 +75,7 @@ extension BrowsingViewController: UITextFieldDelegate {
 			return
 		}
 
-		if parseSearch(searchFl?.text) != nil {
+		if Self.parseSearch(searchFl?.text, ignoreDots: !Settings.searchLiveStopDot) != nil {
 			// That's not a search, that's a valid URL. -> Remove live search results.
 
 			return liveSearchVc.hide()
@@ -184,7 +184,7 @@ extension BrowsingViewController: UITextFieldDelegate {
 	- parameter search: The user entry, which could be a (semi-)valid URL or a search engine query.
 	- returns: A parsed (and fixed) URL or `nil`, in which case you should treat the string as a search engine query.
 	*/
-	func parseSearch(_ search: String?) -> URL? {
+	class func parseSearch(_ search: String?, ignoreDots: Bool) -> URL? {
 		// Must not be empty, must not be the explicit blank page.
 		if let search = search,
 		   !search.isEmpty
@@ -204,7 +204,7 @@ extension BrowsingViewController: UITextFieldDelegate {
 			}
 
 			if search.range(of: #"\s+"#, options: .regularExpression) != nil
-				|| !search.contains(".")
+				|| (ignoreDots || !search.contains("."))
 			{
 				// Search contains spaces or contains no dots. That's really a search!
 				return nil
@@ -215,7 +215,7 @@ extension BrowsingViewController: UITextFieldDelegate {
 				let scheme = urlc.scheme?.lowercased() ?? ""
 
 				if scheme.isEmpty {
-					// Set missing scheme to HTTP.
+					// Set missing scheme to HTTPS.
 					return setHttpsScheme(search)
 				}
 
@@ -258,7 +258,7 @@ extension BrowsingViewController: UITextFieldDelegate {
 	 - parameter search: The search input given by the user, which might resemble some URL.
 	 - returns: a URL, if the given `search` argument can be parsed as such.
 	 */
-	private func setHttpsScheme(_ search: String) -> URL? {
+	private class func setHttpsScheme(_ search: String) -> URL? {
 		let url = URL(string: "https://\(search)")
 
 		if url?.isOnion ?? false {
