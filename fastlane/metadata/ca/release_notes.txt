@@ -1,4 +1,6 @@
-- Actualitzat Tor a la versió 0.4.9.17.
-- Actualitzat Lyrebird a la versió 0.10.0.
-- Actualitzat Snowflake a la versió 2.15.3.
-- Millores menors en el disseny per a l'iPhone Duo.
+- Millorada la usabilitat de "Completa automàticament els resultats de cerca":
+  - Restablida la funcionalitat "Atura la completació automàtica al primer punt". Sembla que s'ha ignorat durant molt de temps.
+  - Quan el resultat de cerca seleccionat sembla una URL, utilitza-la immediatament; no mostra la pàgina de cerca.
+- Actualitzat Tor a la versió 0.4.9.18.
+- Actualitzat Lyrebird a la versió 0.10.1.
+- Actualitzat Snowflake a la versió 2.15.4.

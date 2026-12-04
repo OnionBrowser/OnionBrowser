@@ -1,4 +1,6 @@
-- Tor päivitettiin versioon 0.4.9.17.
-- Lyrebird päivitettiin versioon 0.10.0.
-- Snowflake päivitettiin versioon 2.15.3.
-- iPhone Duo -sovellukseen tehtiin pieniä ulkoasun parannuksia.
+- Parannettu ”Hakutulosten automaattinen täydennys” -toiminnon käytettävyys:
+  - Palautettu ”Lopeta automaattinen täydennys ensimmäisen pisteen kohdalla” -toiminto. Sitä näyttää olleen pitkään huomiotta.
+  - Kun valittu hakutulos näyttää URL-osoitteelta, käytä sitä välittömästi, älä näytä hakusivua.
+- Tor päivitetty versioon 0.4.9.18.
+- Lyrebird päivitetty versioon 0.10.1.
+- Snowflake päivitetty versioon 2.15.4.

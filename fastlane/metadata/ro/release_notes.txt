@@ -1,4 +1,6 @@
-- S-a actualizat Tor la versiunea 0.4.9.17.
-- S-a actualizat Lyrebird la versiunea 0.10.0.
-- S-a actualizat Snowflake la versiunea 2.15.3.
-- S-au adus îmbunătățiri minore la aspectul aplicației iPhone Duo.
+- Îmbunătățirea experienței de utilizare a funcției „Completare automată a rezultatelor căutării”:
+  - S-a restabilit funcționalitatea „Oprire completare automată la primul punct”. Se pare că aceasta a fost ignorată mult timp.
+  - Când rezultatul selectat al căutării arată ca o adresă URL, se utilizează imediat, fără a se afișa pagina de căutare.
+- S-a actualizat Tor la versiunea 0.4.9.18.
+- S-a actualizat Lyrebird la versiunea 0.10.1.
+- S-a actualizat Snowflake la versiunea 2.15.4.

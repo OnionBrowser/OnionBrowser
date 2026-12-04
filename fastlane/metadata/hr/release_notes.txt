@@ -1,4 +1,6 @@
-- Ažuriran Tor na verziju 0.4.9.17.
-- Ažuriran Lyrebird na verziju 0.10.0.
-- Ažuriran Snowflake na verziju 2.15.3.
-- Manja poboljšanja izgleda za iPhone Duo.
+- Poboljšana upotrebljivost značajke "Automatsko dovršavanje rezultata pretraživanja":
+  - Vraćena je funkcionalnost "Zaustavi automatsko dovršavanje nakon prve točke". Čini se da je dugo bila zanemarena.
+  - Kada odabrani rezultat pretraživanja izgleda kao URL, odmah ga upotrijebite, ne prikazujte stranicu za pretraživanje.
+- Ažuriran Tor na verziju 0.4.9.18.
+- Ažuriran Lyrebird na verziju 0.10.1.
+- Ažuriran Snowflake na verziju 2.15.4.

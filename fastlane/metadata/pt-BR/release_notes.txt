@@ -1,4 +1,6 @@
-- Atualizou o Tor para a versão 0.4.9.17.
-- Atualizou o Lyrebird para a versão 0.10.0.
-- Atualizou o Snowflake para a versão 2.15.3.
-- Pequenas melhorias no layout do iPhone Duo.
+- Melhoria na usabilidade dos “Resultados de pesquisa com preenchimento automático”:
+  - Restaurada a funcionalidade “Interromper o preenchimento automático ao primeiro ponto”. Parece que ela estava desativada há muito tempo.
+  - Quando o resultado de pesquisa selecionado se parecer com uma URL, use-a imediatamente, sem exibir a página de pesquisa.
+- Atualização do Tor para a versão 0.4.9.18.
+- Atualização do Lyrebird para a versão 0.10.1.
+- Atualização do Snowflake para a versão 2.15.4.

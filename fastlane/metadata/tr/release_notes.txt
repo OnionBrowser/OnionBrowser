@@ -1,4 +1,6 @@
-- Tor, 0.4.9.17 sürümüne güncellendi.
-- Lyrebird, 0.10.0 sürümüne güncellendi.
-- Snowflake, 2.15.3 sürümüne güncellendi.
-- iPhone Duo için küçük düzen iyileştirmeleri yapıldı.
+- "Arama Sonuçlarında Otomatik Tamamlama" özelliğinin kullanılabilirliği iyileştirildi:
+  - "İlk Noktada Otomatik Tamamlamayı Durdur" işlevi geri getirildi. Bu işlev uzun süredir göz ardı edilmiş gibi görünüyor.
+  - Seçilen arama sonucu bir URL'ye benziyorsa, hemen kullanılsın; arama sayfası gösterilmesin.
+- Tor, 0.4.9.18 sürümüne güncellendi.
+- Lyrebird, 0.10.1 sürümüne güncellendi.
+- Snowflake, 2.15.4 sürümüne güncellendi.

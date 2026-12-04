@@ -1,4 +1,6 @@
-- A Tor verziója 0.4.9.17-ra frissült.
-- A Lyrebird verziója 0.10.0-ra frissült.
-- A Snowflake verziója 2.15.3-ra frissült.
-- Kisebb elrendezési javítások az iPhone Duo alkalmazásban.
+- A „Keresési eredmények automatikus kiegészítése” funkció használhatóságának javítása:
+  - Visszaállítottuk az „Automatikus kiegészítés leállítása az első pontnál” funkciót. Úgy tűnik, ezt hosszú ideje figyelmen kívül hagyták.
+  - Ha a kiválasztott keresési eredmény URL-nek tűnik, akkor azt azonnal használja, ne jelenítsen meg keresési oldalt.
+- A Tor verziója 0.4.9.18-ra frissült.
+- A Lyrebird verziója 0.10.1-re frissült.
+- A Snowflake verziója 2.15.4-re frissült.

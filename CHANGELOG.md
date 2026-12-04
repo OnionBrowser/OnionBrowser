@@ -1,5 +1,13 @@
 #  Onion Browser Changelog
 
+## 3.5.0
+- Improved "Auto-Complete Search Results" usability:
+  - Restored "Stop Auto-Complete at First Dot" functionality. Seems to have been ignored for a long time.
+  - When selected search result looks like a URL, use it immediately, do not show search page.
+- Updated Tor to 0.4.9.18.
+- Updated Lyrebird to 0.10.1.
+- Updated Snowflake to 2.15.4.
+
 ## 3.4.6
 - Updated Tor to 0.4.9.17.
 - Updated Lyrebird to 0.10.0.

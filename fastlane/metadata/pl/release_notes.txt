@@ -1,4 +1,6 @@
-- Zaktualizowano program Tor do wersji 0.4.9.17.
-- Zaktualizowano program Lyrebird do wersji 0.10.0.
-- Zaktualizowano program Snowflake do wersji 2.15.3.
-- Wprowadzono drobne poprawki w układzie graficznym aplikacji iPhone Duo.
+- Poprawiono użyteczność funkcji „Autouzupełnianie wyników wyszukiwania”:
+  - Przywrócono funkcję „Zatrzymaj autouzupełnianie po pierwszej kropce”. Wygląda na to, że przez długi czas nie była ona uwzględniana.
+  - Gdy wybrany wynik wyszukiwania wygląda jak adres URL, należy go od razu wykorzystać, nie wyświetlając strony wyszukiwania.
+- Zaktualizowano Tor do wersji 0.4.9.18.
+- Zaktualizowano Lyrebird do wersji 0.10.1.
+- Zaktualizowano Snowflake do wersji 2.15.4.

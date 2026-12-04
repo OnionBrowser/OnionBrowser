@@ -1,4 +1,6 @@
-- Aktualizován Tor na verzi 0.4.9.17.
-- Aktualizován Lyrebird na verzi 0.10.0.
-- Aktualizován Snowflake na verzi 2.15.3.
-- Drobná vylepšení rozvržení pro iPhone Duo.
+- Vylepšená použitelnost funkce „Automatické doplňování výsledků vyhledávání“:
+  - Obnovena funkce „Zastavit automatické doplňování po první tečce“. Zdá se, že byla dlouhou dobu ignorována.
+  - Pokud vybraný výsledek vyhledávání vypadá jako URL, použij jej okamžitě, nezobrazuj stránku s výsledky vyhledávání.
+- Aktualizován Tor na verzi 0.4.9.18.
+- Aktualizován Lyrebird na verzi 0.10.1.
+- Aktualizován Snowflake na verzi 2.15.4.

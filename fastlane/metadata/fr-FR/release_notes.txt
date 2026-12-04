@@ -1,4 +1,6 @@
-- Mise à jour de Tor vers la version 0.4.9.17.
-- Mise à jour de Lyrebird vers la version 0.10.0.
-- Mise à jour de Snowflake vers la version 2.15.3.
-- Améliorations mineures de la mise en page pour iPhone Duo.
+- Amélioration de l'ergonomie de la fonctionnalité « Résultats de recherche à saisie semi-automatique » :
+  - Rétablissement de la fonctionnalité « Arrêter la saisie semi-automatique au premier point ». Celle-ci semblait avoir été négligée depuis longtemps.
+  - Lorsqu'un résultat de recherche sélectionné ressemble à une URL, l'utiliser immédiatement sans afficher la page de recherche.
+- Mise à jour de Tor vers la version 0.4.9.18.
+- Mise à jour de Lyrebird vers la version 0.10.1.
+- Mise à jour de Snowflake vers la version 2.15.4.

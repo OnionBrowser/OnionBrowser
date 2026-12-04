@@ -1,4 +1,6 @@
-- Oppdatert Tor til versjon 0.4.9.17.
-- Oppdatert Lyrebird til versjon 0.10.0.
-- Oppdatert Snowflake til versjon 2.15.3.
-- Mindre forbedringer av oppsettet for iPhone Duo.
+- Forbedret brukervennlighet for «Automatisk fullføring av søkeresultater»:
+  - Gjenopprettet funksjonen «Stopp automatisk fullføring ved første punktum». Denne ser ut til å ha blitt ignorert i lang tid.
+  - Når et valgt søkeresultat ser ut som en URL, skal den brukes umiddelbart, uten at søkesiden vises.
+- Oppdatert Tor til 0.4.9.18.
+- Oppdatert Lyrebird til 0.10.1.
+- Oppdatert Snowflake til 2.15.4.

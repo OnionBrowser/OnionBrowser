@@ -1,4 +1,6 @@
-- Đã cập nhật Tor lên phiên bản 0.4.9.17.
-- Đã cập nhật Lyrebird lên phiên bản 0.10.0.
-- Đã cập nhật Snowflake lên phiên bản 2.15.3.
-- Một số cải tiến nhỏ về giao diện cho iPhone Duo.
+- Cải thiện trải nghiệm người dùng cho tính năng “Tự động hoàn thành kết quả tìm kiếm”:
+  - Khôi phục tính năng “Dừng tự động hoàn thành tại dấu chấm đầu tiên”. Tính năng này dường như đã bị bỏ qua trong một thời gian dài.
+  - Khi kết quả tìm kiếm được chọn trông giống một URL, hãy sử dụng ngay lập tức, không hiển thị trang tìm kiếm.
+- Cập nhật Tor lên phiên bản 0.4.9.18.
+- Cập nhật Lyrebird lên phiên bản 0.10.1.
+- Cập nhật Snowflake lên phiên bản 2.15.4.
