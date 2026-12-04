@@ -355,7 +355,6 @@
 		A02414352A0260B1009AEE25 /* WhyViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = WhyViewController.xib; sourceTree = "<group>"; };
 		A02414362A0260B1009AEE25 /* WhyViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhyViewController.swift; sourceTree = "<group>"; };
 		A025F27421F62C100034B947 /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
-		A02640D42E33A9A0003D2C60 /* update-blocklist.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = "update-blocklist.sh"; sourceTree = "<group>"; };
 		A02640D62E33A9EE003D2C60 /* light-onlydomains.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "light-onlydomains.txt"; sourceTree = "<group>"; };
 		A028857F2893FA23007D5AE8 /* WebsiteStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebsiteStorage.swift; sourceTree = "<group>"; };
 		A028858128940B93007D5AE8 /* Storage2ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Storage2ViewController.swift; sourceTree = "<group>"; };
@@ -395,10 +394,6 @@
 		A07754F12FE038FC00B1EC4E /* BaseNavigationDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseNavigationDelegate.swift; sourceTree = "<group>"; };
 		A077D6BA2F361FED00CFC6FD /* .weblate */ = {isa = PBXFileReference; lastKnownFileType = text; path = .weblate; sourceTree = "<group>"; };
 		A07B55FB23D736D60051663B /* CertificateViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CertificateViewController.swift; sourceTree = "<group>"; };
-		A07D65582208A2540002D775 /* mk_build_versions.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = mk_build_versions.sh; sourceTree = "<group>"; };
-		A07D65592208A2540002D775 /* decode_bundle_version.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = decode_bundle_version.sh; sourceTree = "<group>"; };
-		A07D655A2208A2540002D775 /* decimalize_git_hash.bash */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = decimalize_git_hash.bash; sourceTree = "<group>"; };
-		A07D655B2208A2540002D775 /* minutes_since_date.bash */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = minutes_since_date.bash; sourceTree = "<group>"; };
 		A07D655C2208A4320002D775 /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.markdown; };
 		A07D655D2208A6DA0002D775 /* .gitignore */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 		A07DD6B42AC5914B00441B48 /* TorManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TorManager.swift; sourceTree = "<group>"; };
@@ -578,8 +573,6 @@
 		A0BF524023AFC3580096624A /* URL+Helpers.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "URL+Helpers.swift"; sourceTree = "<group>"; };
 		A0BF524323AFC3580096624A /* String+Helpers.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "String+Helpers.swift"; sourceTree = "<group>"; };
 		A0BFD3E8289D4F5200CB9F6D /* Tab+WKUIDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tab+WKUIDelegate.swift"; sourceTree = "<group>"; };
-		A0BFD3EA289D6D9100CB9F6D /* testpage */ = {isa = PBXFileReference; lastKnownFileType = folder; path = testpage; sourceTree = "<group>"; };
-		A0C0FE952EF5AA6100619E60 /* translate-release-notes.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = "translate-release-notes.sh"; sourceTree = "<group>"; };
 		A0C1FB102D50FC5200AE97A7 /* BlocklistViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlocklistViewController.swift; sourceTree = "<group>"; };
 		A0C1FB112D50FC5200AE97A7 /* UrlBlocker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UrlBlocker.swift; sourceTree = "<group>"; };
 		A0C1FB152D50FC7400AE97A7 /* TlsCertificate_Tests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TlsCertificate_Tests.m; sourceTree = "<group>"; };
@@ -615,6 +608,11 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		A03237BB30C2DB2400F902EC /* build-util */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "build-util";
+			sourceTree = "<group>";
+		};
 		A03CBD982F3B98EA00B22D96 /* misc */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = misc;
@@ -739,7 +737,7 @@
 			children = (
 				A07D655D2208A6DA0002D775 /* .gitignore */,
 				A010FA191E798C0400E04222 /* BUILD.md */,
-				A07D65572208A2540002D775 /* build-util */,
+				A03237BB30C2DB2400F902EC /* build-util */,
 				A0A4F6A42818530E0089E7D5 /* fastlane */,
 				A0894E36236AE7C800EE2743 /* CHANGELOG.md */,
 				A06F5F49275692060023622E /* .bartycrouch.toml */,
@@ -748,20 +746,6 @@
 				A03CBD982F3B98EA00B22D96 /* misc */,
 			);
 			name = Build;
-			sourceTree = "<group>";
-		};
-		A07D65572208A2540002D775 /* build-util */ = {
-			isa = PBXGroup;
-			children = (
-				A0BFD3EA289D6D9100CB9F6D /* testpage */,
-				A07D65582208A2540002D775 /* mk_build_versions.sh */,
-				A07D65592208A2540002D775 /* decode_bundle_version.sh */,
-				A07D655A2208A2540002D775 /* decimalize_git_hash.bash */,
-				A07D655B2208A2540002D775 /* minutes_since_date.bash */,
-				A02640D42E33A9A0003D2C60 /* update-blocklist.sh */,
-				A0C0FE952EF5AA6100619E60 /* translate-release-notes.sh */,
-			);
-			path = "build-util";
 			sourceTree = "<group>";
 		};
 		A0A8E5F523C88FFB007E5FAD /* Startup */ = {
@@ -963,10 +947,9 @@
 			buildConfigurationList = 01801EB81A32CA2A002B4718 /* Build configuration list for PBXNativeTarget "OnionBrowser" */;
 			buildPhases = (
 				A06F5F4A275692870023622E /* BartyCrouch */,
-				A02640D52E33A9B2003D2C60 /* Load Blocklist */,
+				A032388C30C2E83900F902EC /* Load Resources */,
 				01801E8E1A32CA2A002B4718 /* Sources */,
 				01801E8F1A32CA2A002B4718 /* Frameworks */,
-				A0D8469F3093C0BD007886E8 /* Load GeoIP files */,
 				01801E901A32CA2A002B4718 /* Resources */,
 			);
 			buildRules = (
@@ -1204,7 +1187,7 @@
 			shellPath = /bin/sh;
 			shellScript = "\"$SRCROOT\"/build-util/mk_build_versions.sh\n";
 		};
-		A02640D52E33A9B2003D2C60 /* Load Blocklist */ = {
+		A032388C30C2E83900F902EC /* Load Resources */ = {
 			isa = PBXShellScriptBuildPhase;
 			alwaysOutOfDate = 1;
 			buildActionMask = 2147483647;
@@ -1214,14 +1197,14 @@
 			);
 			inputPaths = (
 			);
-			name = "Load Blocklist";
+			name = "Load Resources";
 			outputFileListPaths = (
 			);
 			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "# Type a script or drag a script file from your workspace to insert its path.\nbuild-util/update-blocklist.sh\n";
+			shellScript = "\"$SRCROOT\"/build-util/update-resources.sh\n";
 		};
 		A06F5F4A275692870023622E /* BartyCrouch */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -1241,25 +1224,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "if [ -f /opt/homebrew/bin/bartycrouch ]; then\n    /opt/homebrew/bin/bartycrouch update -x\n    /opt/homebrew/bin/bartycrouch lint -x\nelse\n    echo \"warning: BartyCrouch not installed. Download it form https://github.com/Flinesoft/BartyCrouch\"\nfi\n";
-		};
-		A0D8469F3093C0BD007886E8 /* Load GeoIP files */ = {
-			isa = PBXShellScriptBuildPhase;
-			alwaysOutOfDate = 1;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-			);
-			name = "Load GeoIP files";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "#!/bin/sh\n\nDEST=\"$PROJECT_DIR/Resources\"\n\nmkdir -p \"$DEST\"\ncd \"$DEST\"\n\n# Test if file is older then 1 week.\nOLD=\"$(find geoip -mmin +10080 2>/dev/null)\"\n\n# Only download, if files are not existing or older than 1 week.\nif [ ! -f geoip -o ! -z \"$OLD\" ]; then\n    curl --remote-name --location https://gitlab.torproject.org/tpo/core/tor/-/raw/main/src/config/geoip\n    curl --remote-name --location https://gitlab.torproject.org/tpo/core/tor/-/raw/main/src/config/geoip6\nfi\n";
 		};
 /* End PBXShellScriptBuildPhase section */
 
