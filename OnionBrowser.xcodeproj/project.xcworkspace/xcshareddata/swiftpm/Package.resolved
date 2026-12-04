@@ -41,8 +41,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/tladesignz/IPtProxy.git",
       "state" : {
-        "revision" : "b7f48914e10de6a198510e843e1a7d8f56f658e5",
-        "version" : "5.9.0"
+        "revision" : "9f533ed6a3946487941e4a4a97fbc3ff8087966b",
+        "version" : "5.10.0"
       }
     },
     {
@@ -104,8 +104,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/iCepa/Tor.framework",
       "state" : {
-        "revision" : "9c5df82840cd83a62b592293c2e53249ffa1e083",
-        "version" : "409.17.1"
+        "revision" : "f5f5d972f815373c3d0cfded8493fbf419688e3a",
+        "version" : "409.18.1"
       }
     }
   ],
