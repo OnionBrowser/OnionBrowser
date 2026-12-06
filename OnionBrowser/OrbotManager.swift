@@ -22,7 +22,7 @@ class OrbotManager : NSObject, OrbotStatusChangeListener {
 
 	public private(set) var lastInfo: OrbotKit.Info?
 
-	public private(set) var lastError: Error?
+	public var lastError: Error?
 
 
 	// MARK: Public Methods
