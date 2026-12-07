@@ -32,7 +32,7 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
 	private var firstRun = true
 
-	private var launchUrls: Set<UIOpenURLContext>?
+	private var launchUrls = [URL]()
 
 
 	func scene(_ scene: UIScene, willConnectTo session: UISceneSession,
@@ -45,9 +45,13 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 		window = UIWindow(frame: scene.coordinateSpace.bounds)
 		window?.windowScene = scene
 
-		if !connectionOptions.urlContexts.isEmpty {
-			launchUrls = connectionOptions.urlContexts
-		}
+		// Universal links
+		launchUrls.append(contentsOf: connectionOptions.userActivities.compactMap({
+			$0.activityType == NSUserActivityTypeBrowsingWeb ? $0.webpageURL : nil
+		}))
+
+		// Custom scheme
+		launchUrls.append(contentsOf: connectionOptions.urlContexts.map({ $0.url }))
 
 		if Settings.tabSecurity == .alwaysRemember
 			|| (
@@ -133,8 +137,16 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 		handle(shortcutItem, starting: false, completionHandler)
 	}
 
+	func scene(_ scene: UIScene, continue userActivity: NSUserActivity) {
+		if userActivity.activityType == NSUserActivityTypeBrowsingWeb,
+		   let url = userActivity.webpageURL
+		{
+			handle(urls: [url])
+		}
+	}
+
 	func scene(_ scene: UIScene, openURLContexts URLContexts: Set<UIOpenURLContext>) {
-		handle(urlContexts: URLContexts)
+		handle(urls: URLContexts.map({ $0.url }))
 	}
 
 	func sceneWillResignActive(_ scene: UIScene) {
@@ -267,23 +279,23 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 		}
 	}
 
-	private func handle(urlContexts: Set<UIOpenURLContext>) {
-		for context in urlContexts {
-			if let urlc = URLComponents(url: context.url, resolvingAgainstBaseURL: true),
-			   urlc.scheme == "onionbrowser"
+	private func handle(urls: [URL]) {
+		for url in urls {
+			if let urlc = URLComponents(url: url, resolvingAgainstBaseURL: true),
+			   urlc.scheme == "onionbrowser" || (urlc.scheme == "https" && urlc.host == "onionbrowser.com")
 			{
-				if urlc.path == "token-callback" {
+				if urlc.path.hasSuffix("token-callback") {
 					let token = urlc.queryItems?.first(where: { $0.name == "token" })?.value
 
 					Settings.orbotApiToken = token?.isEmpty ?? true ? Settings.orbotAccessDenied : token
 				}
-				else if urlc.path == "main" {
+				else if urlc.path.hasSuffix("main") {
 					// Ignore. We just returned from Orbot.
 					// Do nothing more than already done: show the app.
 				}
 			}
 			else {
-				browsingUi.addNewTab(context.url.withFixedScheme)
+				browsingUi.addNewTab(url.withFixedScheme)
 			}
 		}
 	}

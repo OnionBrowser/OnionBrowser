@@ -187,7 +187,10 @@ class PermissionViewController: UIViewController, WhyDelegate {
 			// Reset error, so evaluation in #viewWillAppear works correctly after return.
 			OrbotManager.shared.lastError = nil
 
-			await OrbotKit.shared.open(.requestApiToken(needBypass: false, callback: URL(string: "onionbrowser:token-callback")))
+			await OrbotKit.shared.open(.requestApiToken(
+				needBypass: false,
+				callback: URL(string: "https://onionbrowser.com/rc/token-callback"),
+				fallback: URL(string: "onionbrowser:token-callback")))
 		}
 	}
 
