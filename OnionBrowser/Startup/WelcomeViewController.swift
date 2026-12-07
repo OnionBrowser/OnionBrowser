@@ -40,7 +40,7 @@ class WelcomeViewController: UIViewController {
 		Settings.updateAdvertiseLockdownMode = true
 
 		Task {
-			view.sceneDelegate?.show(await OrbotManager.shared.checkStatus())
+			await view.sceneDelegate?.show(await OrbotManager.shared.checkStatus())
 		}
 	}
 }

@@ -111,7 +111,7 @@ class StartOrbotViewController: UIViewController, WhyDelegate {
 
 		Task {
 			if useBuiltInTor {
-				view.sceneDelegate?.show(await OrbotManager.shared.checkStatus())
+				await view.sceneDelegate?.show(await OrbotManager.shared.checkStatus())
 			}
 			else {
 				if info?.status == .stopped {

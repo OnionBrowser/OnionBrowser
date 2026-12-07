@@ -71,7 +71,7 @@ class OrbotOrBuiltInViewController: UIViewController, WhyDelegate {
 		Settings.useBuiltInTor = useBuiltInTor
 
 		Task {
-			view.sceneDelegate?.show(await OrbotManager.shared.checkStatus())
+			await view.sceneDelegate?.show(await OrbotManager.shared.checkStatus())
 		}
 	}
 

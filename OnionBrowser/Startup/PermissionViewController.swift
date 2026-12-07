@@ -177,7 +177,7 @@ class PermissionViewController: UIViewController, WhyDelegate {
 		Settings.useBuiltInTor = nil
 
 		Task {
-			view.sceneDelegate?.show(await OrbotManager.shared.checkStatus())
+			await view.sceneDelegate?.show(await OrbotManager.shared.checkStatus())
 		}
 	}
 

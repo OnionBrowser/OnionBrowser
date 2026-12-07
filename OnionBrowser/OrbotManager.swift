@@ -193,12 +193,12 @@ class OrbotManager : NSObject, OrbotStatusChangeListener {
 				fullStop()
 
 				for delegate in AppDelegate.shared?.sceneDelegates ?? [] {
-					delegate.show(await checkStatus())
+					await delegate.show(await checkStatus())
 				}
 			}
 			else {
 				for delegate in AppDelegate.shared?.sceneDelegates ?? [] {
-					delegate.show()
+					await delegate.show()
 				}
 			}
 		}
@@ -211,7 +211,7 @@ class OrbotManager : NSObject, OrbotStatusChangeListener {
 			fullStop()
 
 			for delegate in AppDelegate.shared?.sceneDelegates ?? [] {
-				delegate.show(await checkStatus())
+				await delegate.show(await checkStatus())
 			}
 		}
 	}

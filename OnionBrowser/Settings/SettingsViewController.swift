@@ -55,7 +55,7 @@ class SettingsViewController: FixedFormViewController {
 				Settings.useBuiltInTor = false
 
 				Task {
-					self?.view.sceneDelegate?.show(await OrbotManager.shared.checkStatus())
+					await self?.view.sceneDelegate?.show(await OrbotManager.shared.checkStatus())
 				}
 			}
 		}

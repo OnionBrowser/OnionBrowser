@@ -124,9 +124,7 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 		BlurredSnapshot.remove()
 
 		Task {
-			let vc = await OrbotManager.shared.checkStatus()
-
-			show(vc)
+			await show(await OrbotManager.shared.checkStatus())
 		}
 	}
 
@@ -192,42 +190,17 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 	// MARK: Public Methods
 
 	@MainActor
-	func show(_ viewController: UIViewController? = nil, _ completion: ((Bool) -> Void)? = nil) {
+	@discardableResult
+	func show(_ viewController: UIViewController? = nil) async -> Bool {
 		if window == nil {
 			window = UIWindow(frame: UIScreen.main.bounds)
 			window?.backgroundColor = .accent
 		}
 
 		var viewController = viewController
-		var completion = completion
 
 		if viewController == nil || viewController is BrowsingViewController {
 			viewController = browsingUi
-
-			let outerCompletion = completion
-
-			completion = { [weak self] finished in
-				if let launchUrls = self?.launchUrls {
-					self?.handle(urlContexts: launchUrls)
-					self?.launchUrls = nil
-				}
-
-				self?.browsingUi.becomesVisible()
-
-				// Seems, we're running via Tor. Set up bookmarks, if not done, yet.
-				if self?.firstRun ?? false {
-					self?.firstRun = false
-
-					NcBookmarks.firstRunSetup()
-					NcBookmarks.migrateToV3()
-
-					if let vc = self?.browsingUi {
-						UpdateAdvertisement.lockdownMode(vc)
-					}
-				}
-
-				outerCompletion?(finished)
-			}
 		}
 
 		if viewController?.restorationIdentifier == nil {
@@ -237,8 +210,31 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 		window?.rootViewController = viewController
 		window?.makeKeyAndVisible()
 
-		UIView.transition(with: window!, duration: 0.3, options: .transitionCrossDissolve,
-						  animations: {}, completion: completion)
+		let finished = await withCheckedContinuation { (continuation: CheckedContinuation<Bool, Never>) in
+			UIView.transition(with: window!, duration: 0.3, options: .transitionCrossDissolve, animations: {})
+			{ finished in
+				continuation.resume(returning: finished)
+			}
+		}
+
+		if let vc = viewController as? BrowsingViewController {
+			handle(urls: launchUrls)
+			launchUrls.removeAll()
+
+			vc.becomesVisible()
+
+			// Seems, we're running via Tor. Set up bookmarks, if not done, yet.
+			if firstRun {
+				firstRun = false
+
+				NcBookmarks.firstRunSetup()
+				NcBookmarks.migrateToV3()
+
+				UpdateAdvertisement.lockdownMode(browsingUi)
+			}
+		}
+
+		return finished
 	}
 
 

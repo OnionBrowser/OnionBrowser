@@ -133,9 +133,9 @@ class StartTorViewController: UIViewController, BridgesConfDelegate {
 				AppDelegate.shared?.allOpenTabs.forEach { tab in
 					tab.reinitWebView()
 				}
-
-				self?.view.sceneDelegate?.show(orbotStatus)
 			}
+
+			await self?.view.sceneDelegate?.show(orbotStatus)
 		}
 	}
 
