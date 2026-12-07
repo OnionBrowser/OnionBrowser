@@ -1976,7 +1976,7 @@
 			repositoryURL = "https://github.com/guardianproject/orbotkit";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 2.0.0;
+				minimumVersion = 2.2.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
