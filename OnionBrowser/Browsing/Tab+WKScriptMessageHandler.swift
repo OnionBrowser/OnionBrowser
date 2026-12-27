@@ -45,11 +45,19 @@ extension Tab: WKScriptMessageHandler {
 		})();
 	"""
 
+#if APP_STORE
 	private static let donateScript = """
 		window.showDonate = function() {
 			window.webkit.messageHandlers.showDonate.postMessage(null);
 		};
 	"""
+#else
+	private static let donateScript = """
+		window.showDonate = function() {
+			window.location.href = "https://onionbrowser.com/donate"
+		};
+	"""
+#endif
 
 	private static let gpcScript = """
 		navigator.globalPrivacyControl = true;

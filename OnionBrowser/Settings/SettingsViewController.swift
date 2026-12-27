@@ -318,7 +318,15 @@ class SettingsViewController: FixedFormViewController {
 			$0.cell.selectionStyle = .default
 		}
 		.onCellSelection { [weak self] _, _ in
+#if APP_STORE
 			self?.navigationController?.pushViewController(DonationViewController(), animated: true)
+#else
+			self?.view.sceneDelegate?.browsingUi.addNewTab(
+				URL(string: "https://onionbrowser.com/donate"),
+				transition: .notAnimated)
+
+			self?.dismsiss_()
+#endif
 		}
 
 		<<< ButtonRow() {
