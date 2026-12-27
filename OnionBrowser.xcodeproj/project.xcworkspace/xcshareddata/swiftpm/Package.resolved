@@ -41,8 +41,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/tladesignz/IPtProxy.git",
       "state" : {
-        "revision" : "9f533ed6a3946487941e4a4a97fbc3ff8087966b",
-        "version" : "5.10.0"
+        "revision" : "3eef50e7bee4dfd53904d9059b24eebea6a8bcbc",
+        "version" : "5.11.0"
       }
     },
     {
@@ -50,8 +50,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/tladesignz/IPtProxyUI-ios",
       "state" : {
-        "revision" : "02359f9b678e3b17d3a4b20b224b4d49ada4d962",
-        "version" : "6.1.1"
+        "revision" : "c51ff69a0eb5c0b2ff1da9a7f2de841a8f35a0e0",
+        "version" : "6.2.0"
       }
     },
     {
@@ -59,8 +59,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/matej/MBProgressHUD",
       "state" : {
-        "revision" : "bca42b801100b2b3a4eda0ba8dd33d858c780b0d",
-        "version" : "1.2.0"
+        "revision" : "65c2c696d68f3fe7252f1a46e99e4f16236e37f5",
+        "version" : "1.4.0"
       }
     },
     {
@@ -95,8 +95,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/scinfu/SwiftSoup",
       "state" : {
-        "revision" : "8397a860c6955924b584c50c5265c6aac0970015",
-        "version" : "2.14.4"
+        "revision" : "55eb40465437a832f1d1c8b633fae1ee4adac5f4",
+        "version" : "2.15.1"
       }
     },
     {
